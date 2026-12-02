@@ -35,6 +35,8 @@ def download(job):
             meta = result["meta"]
             if meta["symbol"].upper() != remote or meta["currency"] != "USD":
                 raise ValueError("Unexpected instrument or currency")
+            if symbol == "SATS" and "strive" not in meta.get("shortName", "").lower():
+                raise ValueError("SATS issuer mismatch")
             series = result["indicators"]["quote"][0]
             adj = result["indicators"].get("adjclose", [{}])[0].get("adjclose", [])
             rows = []
@@ -67,11 +69,14 @@ def main():
         return
     with (ROOT / "snapshot/coverage.csv").open() as f:
         symbols = {r["ticker"] for r in csv.DictReader(f) if int(r["price_rows"])}
-    symbols -= set(json.loads((ROOT / "snapshot/boundaries.json").read_text())["symbols"])
+    boundaries = json.loads((ROOT / "snapshot/boundaries.json").read_text())["symbols"]
+    symbols -= {symbol for symbol, record in boundaries.items() if record.get("last_trading_date")}
     DAILY.mkdir(parents=True, exist_ok=True)
     index = ROOT / "data/status.json"
     previous = json.loads(index.read_text()) if index.exists() else {}
     complete = set(previous.get("complete_sessions", []))
+    if previous.get("tracked_symbols") != len(symbols):
+        complete.clear()
     pending = [d for d in sessions if d not in complete]
     if not pending:
         return
