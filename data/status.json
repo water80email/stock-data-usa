@@ -1,8 +1,23 @@
 {
-  "latest_closed_session": "2026-12-01",
+  "latest_closed_session": "2026-12-02",
   "tracked_symbols": 549,
   "complete_sessions": [
     "2026-12-01"
   ],
-  "missing_by_session": {}
+  "missing_by_session": {
+    "2026-12-02": [
+      "AES",
+      "CCJ",
+      "DIA",
+      "F",
+      "GEO",
+      "IRM",
+      "LLY",
+      "NEE",
+      "NTR",
+      "TMO",
+      "UAMY",
+      "XYZ"
+    ]
+  }
 }
