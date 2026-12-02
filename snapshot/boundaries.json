@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-01",
+  "timezone": "America/New_York",
+  "scope": "Documented regular-exchange security trading boundaries, not a claim about all potential off-exchange transactions.",
+  "symbols": {
+    "CTRA": {
+      "security": "Coterra Energy Inc. common stock",
+      "last": "2026-05-06",
+      "last_trading_date": "2026-05-06",
+      "status": "CONFIRMED_CESSATION_WITH_INFERRED_FINAL_SESSION",
+      "date_precision": "exchange_session_date; no invented exact last-trade timestamp",
+      "cessation_date": "2026-05-07",
+      "cessation_precision": "before_regular_market_open",
+      "derivation": "SEC Item3.01 confirms trading ceased before May7 opening. May6 is previous XNYS session and matches the final observed baseline bar.",
+      "evidence": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858470/000110465926057278/tm2613882d1_8k.htm",
+          "kind": "issuer_SEC_8K",
+          "section": "Item 3.01",
+          "supports": "Actual trading cessation before market opening May7,2026."
+        }
+      ],
+      "boundary_is_direct_quote": false
+    },
+    "DBRG": {
+      "security": "DigitalBridge Group Inc. Class A common stock",
+      "last": "2026-09-29",
+      "last_trading_date": "2026-09-29",
+      "status": "CONFIRMED_CESSATION_WITH_INFERRED_FINAL_SESSION",
+      "date_precision": "exchange_session_date; no invented exact last-trade timestamp",
+      "cessation_date": "2026-09-30",
+      "cessation_precision": "before_regular_market_open",
+      "derivation": "Issuer confirms all common shares removed before September30 opening; exchange confirms suspension September30. September29 is previous XNYS session and final observed baseline bar.",
+      "evidence": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1679688/000110465926112148/tm2626145d9_8k.htm",
+          "kind": "issuer_SEC_8K",
+          "section": "Item 3.01",
+          "supports": "Common shares removed from trading before September30 opening."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/876661/000087666126000800/ruleprovisionnotice.htm",
+          "kind": "NYSE_notification_to_SEC",
+          "supports": "Merger effective before September30 market open; exchange suspension that day."
+        }
+      ],
+      "boundary_is_direct_quote": false,
+      "warning": "Preferred-share cessation October5 is a separate class and is not DBRG common's final session."
+    },
+    "EA": {
+      "security": "Electronic Arts Inc. common stock",
+      "last": "2026-08-04",
+      "last_trading_date": "2026-08-04",
+      "status": "EXPLICIT_EXCHANGE_LAST_TRADING_DATE",
+      "date_precision": "exchange_session_date",
+      "cessation_date": "2026-08-05",
+      "cessation_precision": "marketplace_suspension_effective_date",
+      "evidence": [
+        {
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-545",
+          "kind": "Nasdaq_corporate_action_alert",
+          "supports": "Explicit last-trading date August4 and marketplace suspension August5."
+        }
+      ],
+      "boundary_is_direct_quote": true
+    },
+    "EXAS": {
+      "security": "Exact Sciences Corporation common stock",
+      "last": "2026-03-20",
+      "last_trading_date": "2026-03-20",
+      "status": "EXPLICIT_ISSUER_LAST_TRADING_DATE",
+      "date_precision": "exchange_session_date",
+      "cessation_date": "2026-03-23",
+      "cessation_precision": "acquisition_completion_date",
+      "evidence": [
+        {
+          "url": "https://abbottinvestor.gcs-web.com/static-files/f4534141-f069-4b4b-b918-93c324814877",
+          "kind": "acquirer_SEC_8K_and_issuer_release",
+          "section": "Exhibit99.1,page4",
+          "supports": "Abbott expressly identifies March20 as Exact Sciences final Nasdaq trading day."
+        }
+      ],
+      "boundary_is_direct_quote": true
+    },
+    "ROKU": {
+      "security": "Roku Inc. Class A common stock",
+      "last": "2026-11-06",
+      "last_trading_date": "2026-11-06",
+      "status": "EXPLICIT_EXCHANGE_LAST_TRADING_DATE",
+      "date_precision": "exchange_session_date",
+      "cessation_date": "2026-11-09",
+      "cessation_precision": "marketplace_suspension_effective_date",
+      "evidence": [
+        {
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-806",
+          "kind": "Nasdaq_corporate_action_alert",
+          "supports": "Explicit last-trading date November6 and suspension November9."
+        }
+      ],
+      "boundary_is_direct_quote": true
+    },
+    "SNV": {
+      "security": "Synovus Financial Corp. common stock, former issuer",
+      "last": "2025-12-31",
+      "last_trading_date": "2025-12-31",
+      "status": "CONFIRMED_CESSATION_WITH_INFERRED_FINAL_SESSION",
+      "date_precision": "exchange_session_date; preceding-session derivation accounts for January1 holiday",
+      "cessation_date": "2026-01-02",
+      "cessation_precision": "before_regular_market_open",
+      "derivation": "Successor SEC Item3.01 confirms SNV listing ceased before January2 opening. Prior XNYS session is December31 because January1 is a holiday, corroborated by final baseline bar.",
+      "evidence": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2082866/000114036126000050/ef20061822_8k12b.htm",
+          "kind": "successor_SEC_8K12B",
+          "section": "Item 3.01",
+          "supports": "Specifically includes Synovus SNV common among listings ceased before January2 market opening."
+        }
+      ],
+      "boundary_is_direct_quote": false,
+      "warning": "Nasdaq PNFP anticipated suspension notices alone do not establish SNV final trading; successor SEC notice is used."
+    },
+    "SATS": {
+      "security": "Strive Inc. 15.00% Series A Perpetual SATS Preferred Stock",
+      "first": null,
+      "first_trading_date": null,
+      "observed_first_trading_date": "2026-10-16",
+      "documented_expected_first_trading_date": "2026-10-20",
+      "ipo_closing_date": "2026-10-20",
+      "offering_trade_date": "2026-10-16",
+      "status": "IPO_TERMS_AND_PRE_SETTLEMENT_PRICING_VERIFIED_FIRST_REGULAR_SESSION_UNVERIFIED",
+      "date_precision": "IPO TradeDate October16 and closing October20 exact; first ordinary regular exchange session remains unverified",
+      "evidence": [
+        {
+          "url": "https://investors.strive.com/news-events/news-releases/news-details/2026/Strive-Announces-Nasdaq-Listing-of-SATS-and-Closing-of-Upsized-Initial-Public-Offering/default.aspx",
+          "kind": "issuer_release",
+          "supports": "Confirms IPO closing October20, forecasts regular listing on or around October20."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026071332/asst-20260930.htm",
+          "kind": "issuer_SEC_10Q",
+          "supports": "Retrospectively confirms October20 completed offering and Nasdaq listing."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1920406/000095010326015687/dp255080_fwp.htm",
+          "kind": "issuer_SEC_pricing_terms",
+          "supports": "Offering TradeDate October16 and settlement October20; not proof of first regular exchange trading session."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1920406/000135445726000997/SATS_8A_Cert.pdf",
+          "kind": "Nasdaq_listing_certificate_filed_with_SEC",
+          "supports": "Nasdaq October19 approval upon official notice of issuance for this precise preferred share class."
+        },
+        {
+          "url": "https://api.nasdaq.com/api/quote/SATS/info?assetclass=stocks",
+          "kind": "Nasdaq_security_identity",
+          "supports": "Current symbol explicitly identified as Strive15%SeriesA perpetual preferred, not EchoStar or Strive common."
+        },
+        {
+          "url": "https://api.nasdaq.com/api/quote/SATS/historical?assetclass=stocks&fromdate=2016-12-01&todate=2026-11-30&limit=5000",
+          "kind": "Nasdaq_historical_pricing_observations",
+          "supports": "Reports OHLC and volume onOctober16 and19 plus29overlapping later days on compatible price scale; no session-phase label."
+        }
+      ],
+      "warning": "Do not merge EchoStar old-SATS common or Strive ASST common with this newly issued preferred security.",
+      "first_pricing_session": "2026-10-16",
+      "observed_first_trading_date_precision": "Nasdaq-reported pricing day; venue and when-issued/regular session type unverified",
+      "ordinary_baseline_first_date": "2026-10-20",
+      "listing_certification_date": "2026-10-19",
+      "pre_settlement_pricing_dates": [
+        "2026-10-16",
+        "2026-10-19"
+      ],
+      "extra_rows_file": "reports/decade_recovery/round2/extra/SATS.json"
+    },
+    "WBD": {
+      "security": "Warner Bros. Discovery Inc. Series A common stock",
+      "last": "2026-10-05",
+      "last_trading_date": "2026-10-05",
+      "status": "EXPLICIT_EXCHANGE_LAST_TRADING_DATE",
+      "date_precision": "exchange_session_date",
+      "halt_date": "2026-10-06",
+      "halt_start": "After after-hours session on2026-10-05; halted throughout October6 closing date",
+      "cessation_date": "2026-10-07",
+      "cessation_precision": "formal_marketplace_suspension_effective_date",
+      "evidence": [
+        {
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-710",
+          "kind": "Nasdaq_corporate_action_alert",
+          "supports": "Explicit last-trading date October5; merger closed before October6 opening, halt throughout October6, formal suspension October7."
+        }
+      ],
+      "boundary_is_direct_quote": true,
+      "warning": "Do not treat October7 formal suspension as a final trading date; there was no regular trading October6."
+    }
+  },
+  "unverified": [
+    "SATS exact first regular exchange session unverified; October16 and19 are source-reported pre-settlement pricing observations."
+  ],
+  "method": "Explicit exchange last-trading dates preferred. When only actual pre-open cessation is documented, use prior XNYS session corroborated by observed baseline bar and label derivation. Do not confuse formal delisting/suspension date with final trading session."
+}

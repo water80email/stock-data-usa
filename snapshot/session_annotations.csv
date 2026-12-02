@@ -1,0 +1,3 @@
+ticker,date,phase,regular_session_verified,source_receipt
+SATS,2026-10-16,Pre-settlement pricing,False,round2/extra/SATS.json
+SATS,2026-10-19,Pre-settlement pricing,False,round2/extra/SATS.json
