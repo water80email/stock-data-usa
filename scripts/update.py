@@ -60,7 +60,7 @@ def main():
     today = now.astimezone(NY).date().isoformat()
     if today < START:
         return
-    calendar = xc.get_calendar("XNYS")
+    calendar = xc.get_calendar("XNYS", start="2026-11-25", end=(now + timedelta(days=14)).date().isoformat())
     sessions = [str(s.date()) for s in calendar.sessions_in_range(START, today)
                 if calendar.session_close(s) <= now]
     if not sessions:

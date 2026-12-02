@@ -1,2 +1,3 @@
+pandas==2.3.3
 exchange-calendars==4.11.3
 curl-cffi==0.13.0
