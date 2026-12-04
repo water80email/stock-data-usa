@@ -2,20 +2,12 @@
   "latest_closed_session": "2026-12-03",
   "tracked_symbols": 549,
   "complete_sessions": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-03"
   ],
   "missing_by_session": {
     "2026-12-02": [
       "AES"
-    ],
-    "2026-12-03": [
-      "ADP",
-      "CAH",
-      "CNQ",
-      "DG",
-      "GD",
-      "MDY",
-      "SU"
     ]
   }
 }
