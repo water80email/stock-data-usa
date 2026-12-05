@@ -3,19 +3,12 @@
   "tracked_symbols": 549,
   "complete_sessions": [
     "2026-12-01",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "missing_by_session": {
     "2026-12-02": [
       "AES"
-    ],
-    "2026-12-04": [
-      "ADM",
-      "APO",
-      "APT",
-      "CVX",
-      "JMIA",
-      "TDOC"
     ]
   }
 }
