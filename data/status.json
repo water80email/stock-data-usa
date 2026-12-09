@@ -15,20 +15,12 @@
     ],
     "2026-12-08": [
       "AES",
-      "APT",
       "ASAN",
       "CC",
-      "DAL",
-      "FHN",
-      "IWN",
-      "MOO",
       "RNG",
-      "SAP",
       "SPOT",
-      "STLA",
       "TWLO",
-      "W",
-      "WWR"
+      "W"
     ]
   }
 }
