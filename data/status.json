@@ -1,5 +1,5 @@
 {
-  "latest_closed_session": "2026-12-14",
+  "latest_closed_session": "2026-12-15",
   "tracked_symbols": 549,
   "complete_sessions": [
     "2026-12-01",
@@ -27,6 +27,21 @@
     ],
     "2026-12-14": [
       "AES"
+    ],
+    "2026-12-15": [
+      "ACN",
+      "AES",
+      "BEKE",
+      "DE",
+      "DHR",
+      "FXI",
+      "HD",
+      "HPE",
+      "MANU",
+      "MCK",
+      "SONY",
+      "USB",
+      "VST"
     ]
   }
 }
