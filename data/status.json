@@ -1,5 +1,5 @@
 {
-  "latest_closed_session": "2026-12-16",
+  "latest_closed_session": "2026-12-17",
   "tracked_symbols": 549,
   "complete_sessions": [
     "2026-12-01",
@@ -33,6 +33,23 @@
     ],
     "2026-12-16": [
       "AES"
+    ],
+    "2026-12-17": [
+      "ACN",
+      "AES",
+      "AIG",
+      "COF",
+      "DIA",
+      "ETSY",
+      "GD",
+      "HPQ",
+      "HTZ",
+      "M",
+      "OEF",
+      "PINS",
+      "SPGI",
+      "SPXL",
+      "UPRO"
     ]
   }
 }
