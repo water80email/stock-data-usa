@@ -1,5 +1,5 @@
 {
-  "latest_closed_session": "2026-12-22",
+  "latest_closed_session": "2026-12-23",
   "tracked_symbols": 549,
   "complete_sessions": [
     "2026-12-01",
@@ -52,6 +52,20 @@
       "PNC",
       "SONY",
       "TWLO"
+    ],
+    "2026-12-23": [
+      "AEO",
+      "AES",
+      "BILL",
+      "BTU",
+      "CCJ",
+      "EOG",
+      "ETSY",
+      "GEO",
+      "KGC",
+      "LMT",
+      "LOW",
+      "PSX"
     ]
   }
 }
