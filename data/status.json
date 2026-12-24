@@ -1,5 +1,5 @@
 {
-  "latest_closed_session": "2026-12-23",
+  "latest_closed_session": "2026-12-24",
   "tracked_symbols": 549,
   "complete_sessions": [
     "2026-12-01",
@@ -48,6 +48,25 @@
     ],
     "2026-12-23": [
       "AES"
+    ],
+    "2026-12-24": [
+      "AES",
+      "EL",
+      "EOG",
+      "EPD",
+      "FIS",
+      "GEO",
+      "GNRC",
+      "HPQ",
+      "IGV",
+      "NAK",
+      "PBR",
+      "SAP",
+      "TDOC",
+      "TECK",
+      "UPS",
+      "XOP",
+      "XPEV"
     ]
   }
 }
