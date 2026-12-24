@@ -50,23 +50,7 @@
       "AES"
     ],
     "2026-12-24": [
-      "AES",
-      "EL",
-      "EOG",
-      "EPD",
-      "FIS",
-      "GEO",
-      "GNRC",
-      "HPQ",
-      "IGV",
-      "NAK",
-      "PBR",
-      "SAP",
-      "TDOC",
-      "TECK",
-      "UPS",
-      "XOP",
-      "XPEV"
+      "AES"
     ]
   }
 }
